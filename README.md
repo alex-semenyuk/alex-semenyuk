@@ -28,11 +28,11 @@
     <a href="https://www.scrum.org/user/517210" title="PSMI"><img width="13.3" src="images/Scrumorg-PSMI_certification.png"> Professional Scrum Master™ I</a>
   </div>
   <div align="center">
-    <img height="200em" src="https://awesome-github-stats.azurewebsites.net/user-stats/alex-semenyuk" />
+    <!--<img height="200em" src="https://awesome-github-stats.azurewebsites.net/user-stats/alex-semenyuk" />-->
     <img height="210em" src="https://stackoverflow-card.vercel.app/?userID=2650960"/>
   </div>
   <div align="center">
-   <img height="153em" src="https://github-profile-trophy.vercel.app/?username=alex-semenyuk"/>
+   <!--<img height="153em" src="https://github-profile-trophy.vercel.app/?username=alex-semenyuk"/>-->
    
    \
     ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)  ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)  ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
