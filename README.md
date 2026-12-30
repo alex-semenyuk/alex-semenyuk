@@ -28,7 +28,7 @@
     <a href="https://www.scrum.org/user/517210" title="PSMI"><img width="13.3" src="images/Scrumorg-PSMI_certification.png"> Professional Scrum Master™ I</a>
   </div>
   <div align="center">
-    <!--<img height="200em" src="https://awesome-github-stats.azurewebsites.net/user-stats/alex-semenyuk" />-->
+    <img height="200em" src="https://awesome-github-stats.azurewebsites.net/user-stats/alex-semenyuk" />
     <img height="210em" src="https://stackoverflow-card.vercel.app/?userID=2650960"/>
   </div>
   <div align="center">
